@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Anas-Sd/Leetcode/tree/master/0278-first-bad-version) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Anas-Sd/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sorting
 |  |
@@ -473,4 +474,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/Anas-Sd/Leetcode/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Anas-Sd/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
